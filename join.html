@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join | The Common Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Nunito+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html">The Common Room</a>
+<nav aria-label="Main">
+<button id="menu-toggle" class="icon-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+<ul id="nav-list">
+<li><a href="index.html">Home</a></li>
+<li><a href="events.html">Events</a></li>
+<li><a href="join.html" aria-current="page">Join</a></li>
+<li><button id="theme-toggle" class="icon-btn" aria-label="Switch light or dark theme">Theme</button></li>
+</ul></nav></div></header>
+<main class="wrap">
+<h1>Join the community</h1>
+<form id="join-form" novalidate>
+<div><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name"><p class="error" id="name-error" aria-live="polite"></p></div>
+<div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email"><p class="error" id="email-error" aria-live="polite"></p></div>
+<div><label for="year">Year of study</label>
+<select id="year" name="year"><option value="">Choose your year</option><option>First year</option><option>Second year</option><option>Third year</option><option>Postgraduate</option></select>
+<p class="error" id="year-error" aria-live="polite"></p></div>
+<fieldset><legend>What are you interested in?</legend>
+<label><input type="checkbox" name="interest" value="social"> Social events</label>
+<label><input type="checkbox" name="interest" value="study"> Study groups</label>
+<label><input type="checkbox" name="interest" value="career"> Careers</label>
+<p class="error" id="interest-error" aria-live="polite"></p></fieldset>
+<div><label for="why">Anything you want us to know? (optional)</label><textarea id="why" name="why" rows="3" maxlength="200"></textarea>
+<p class="counter"><span id="count">200</span> characters left</p></div>
+<div><label><input type="checkbox" name="agree"> I agree to be kind and respectful to other members.</label><p class="error" id="agree-error" aria-live="polite"></p></div>
+<button class="btn" type="submit">Join now</button>
+<p id="success" class="success" role="status" hidden>Welcome! Check your email for details of your first event.</p>
+</form>
+</main>
+<footer><div class="wrap">The Common Room, a student community. Run by students, open to everyone.</div></footer>
+<script src="script.js"></script>
+</body></html>
