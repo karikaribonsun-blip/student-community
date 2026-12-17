@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events | The Common Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Nunito+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html">The Common Room</a>
+<nav aria-label="Main">
+<button id="menu-toggle" class="icon-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+<ul id="nav-list">
+<li><a href="index.html">Home</a></li>
+<li><a href="events.html" aria-current="page">Events</a></li>
+<li><a href="join.html">Join</a></li>
+<li><button id="theme-toggle" class="icon-btn" aria-label="Switch light or dark theme">Theme</button></li>
+</ul></nav></div></header>
+<main class="wrap">
+<h1>Upcoming events</h1>
+<div class="filters" role="group" aria-label="Filter events by type">
+<button data-cat="all" aria-pressed="true">All</button>
+<button data-cat="social" aria-pressed="false">Social</button>
+<button data-cat="study" aria-pressed="false">Study</button>
+<button data-cat="career" aria-pressed="false">Career</button>
+</div>
+<div class="grid">
+<article class="event" data-cat="social"><h3>Welcome meetup</h3><p class="when">Mon, 6pm, Student Hub</p><p>Meet the team and other new members. Snacks provided.</p></article>
+<article class="event" data-cat="study"><h3>Study jam</h3><p class="when">Wed, 4pm, Library room 2</p><p>Bring your work and study alongside others.</p></article>
+<article class="event" data-cat="career"><h3>Career night</h3><p class="when">Thu, 7pm, Lecture hall B</p><p>Alumni talk about their first jobs and answer questions.</p></article>
+<article class="event" data-cat="social"><h3>Board games evening</h3><p class="when">Fri, 7pm, Student Hub</p><p>Casual games and no experience needed.</p></article>
+<article class="event" data-cat="career"><h3>CV workshop</h3><p class="when">Next Tue, 5pm, Careers office</p><p>Get feedback on your CV in small groups.</p></article>
+<article class="event" data-cat="study"><h3>Exam prep session</h3><p class="when">Next Thu, 3pm, Library room 4</p><p>Past-paper practice with peer mentors.</p></article>
+</div>
+</main>
+<footer><div class="wrap">The Common Room, a student community. Run by students, open to everyone.</div></footer>
+<script src="script.js"></script>
+</body></html>
